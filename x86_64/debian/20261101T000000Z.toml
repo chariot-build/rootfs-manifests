@@ -1,4 +1,4 @@
-manifest_version = 6
+manifest_version = 7
 
 [[archives]]
 url = "https://github.com/chariot-build/debian-rootfs/releases/download/20261101T000000Z/rootfs-amd64.tar.xz"
@@ -37,6 +37,7 @@ apt-get install -y @ROOT_PACKAGES@
 """
 pkg_download = "apt-get install -y --download-only @PACKAGE@"
 pkg_install = "apt-get install -y @PACKAGE@"
+pkg_cache_purge = "apt-get clean"
 
 [packages]
 binary_map = {

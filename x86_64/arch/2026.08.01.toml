@@ -1,4 +1,4 @@
-manifest_version = 6
+manifest_version = 7
 
 directories = ["/dev/pts", "/dev/shm"]
 files = ["/dev/tty", "/dev/random", "/dev/urandom", "/dev/null", "/dev/zero", "/dev/full"]
@@ -36,6 +36,7 @@ pacman --noconfirm -S @ROOT_PACKAGES@
 """
 pkg_download = "pacman --noconfirm -Sw @PACKAGE@"
 pkg_install = "pacman --noconfirm -S @PACKAGE@"
+pkg_cache_purge = "pacman -Scc --noconfirm"
 
 [packages]
 binary_map = {
