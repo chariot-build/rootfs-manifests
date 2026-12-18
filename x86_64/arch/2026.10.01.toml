@@ -41,7 +41,6 @@ pkg_cache_purge = "pacman -Scc --noconfirm"
 [packages]
 binary_map = {
     bsdtar = "libarchive",
-    unzip = "unzip",
     git = "git",
     patch = "patch",
     wget = "wget",
