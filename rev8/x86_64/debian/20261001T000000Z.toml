@@ -1,4 +1,4 @@
-manifest_version = 7
+manifest_revision = 8
 
 [[archives]]
 url = "https://github.com/chariot-build/debian-rootfs/releases/download/20261001T000000Z/rootfs-amd64.tar.xz"

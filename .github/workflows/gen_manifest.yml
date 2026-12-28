@@ -23,7 +23,7 @@ jobs:
         run: bash tools/gen-debian-manifest.sh "$DEBIAN_DATE"
       - name: Commit and push
         run: |
-          git add x86_64/arch/*.toml x86_64/debian/*.toml
+          git add 'rev*/x86_64/arch/*.toml' 'rev*/x86_64/debian/*.toml'
           if git diff --cached --quiet; then
             echo "No changes to commit"
             exit 0

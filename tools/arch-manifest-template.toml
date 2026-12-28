@@ -1,4 +1,4 @@
-manifest_version = 7
+manifest_revision = %%revision%%
 
 directories = ["/dev/pts", "/dev/shm"]
 files = ["/dev/tty", "/dev/random", "/dev/urandom", "/dev/null", "/dev/zero", "/dev/full"]

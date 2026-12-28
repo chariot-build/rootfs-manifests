@@ -1,11 +1,11 @@
-manifest_version = 7
+manifest_revision = 8
 
 directories = ["/dev/pts", "/dev/shm"]
 files = ["/dev/tty", "/dev/random", "/dev/urandom", "/dev/null", "/dev/zero", "/dev/full"]
 
 [[archives]]
-url = "https://archive.archlinux.org/iso/2026.07.01/archlinux-bootstrap-2026.07.01-x86_64.tar.zst"
-hash = "9cadf82e389427fb61739ad3b0c213b2abd331354fab6460972e4e52bb8ff9e8"
+url = "https://archive.archlinux.org/iso/2026.11.01/archlinux-bootstrap-2026.11.01-x86_64.tar.zst"
+hash = "655bc99849b80859173fa39338a6c910185e952173f6a1a61526cfa34ab8339c"
 compression = "zstd"
 subdir = "root.x86_64"
 
@@ -16,7 +16,7 @@ compression = "xz"
 
 [commands]
 setup = """
-echo "Server = https://archive.archlinux.org/repos/2026/07/01/\\$repo/os/\\$arch" > /etc/pacman.d/mirrorlist
+echo "Server = https://archive.archlinux.org/repos/2026/11/01/\\$repo/os/\\$arch" > /etc/pacman.d/mirrorlist
 
 ln -sf /proc/self/fd /dev/fd
 

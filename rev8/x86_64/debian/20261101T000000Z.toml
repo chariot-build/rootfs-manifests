@@ -1,8 +1,8 @@
-manifest_version = 7
+manifest_revision = 8
 
 [[archives]]
-url = "https://github.com/chariot-build/debian-rootfs/releases/download/20260901T000000Z/rootfs-amd64.tar.xz"
-hash = "734165adaa8e977bfee83ad0bcbe3affd2582448c317d265382e8a3d5e2972b1"
+url = "https://github.com/chariot-build/debian-rootfs/releases/download/20261101T000000Z/rootfs-amd64.tar.xz"
+hash = "acd8b30c1d7efceb6f22d8cb0c80e9542f3d19ebe16be27bd56a25a3f7c94021"
 compression = "xz"
 
 [[archives]]
